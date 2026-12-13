@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🚀 Headless WordPress + Next.js (REST API)
 
-## Getting Started
+یک وب‌سایت مدرن و فوق‌سریع که از **وردپرس به‌صورت Headless** (فقط به‌عنوان بک‌اند و منبع محتوا) و **Next.js** (به‌عنوان فرانت‌اند) ساخته شده است. ارتباط بین فرانت‌اند و بک‌اند از طریق **WordPress REST API** برقرار می‌شود.
 
-First, run the development server:
+این معماری به شما امکان می‌دهد محتوا را در پنل آشنای وردپرس مدیریت کنید، در حالی که سایت با عملکرد، امنیت و SEO فوق‌العاده در Next.js رندر می‌شود.
+
+---
+
+## ✨ ویژگی‌ها
+
+- ⚡ رندر سمت سرور (SSR) و تولید استاتیک (SSG) با Next.js
+- 🔌 اتصال به محتوا از طریق **WordPress REST API** (`/wp-json/wp/v2/...`)
+- 🔍 بهینه‌سازی کامل برای SEO (متادیتای پویا، Open Graph، Sitemap)
+- 🖼️ بهینه‌سازی خودکار تصاویر با `next/image`
+- 🎨 استایل مدرن و واکنش‌گرا
+- 🚀 دیپلوی آسان روی Vercel
+- 🔒 استفاده از متغیرهای محیطی برای امنیت
+- ♻️ استفاده از ISR برای به‌روزرسانی خودکار محتوا
+
+---
+
+## 🛠️ تکنولوژی‌ها
+
+| لایه | تکنولوژی |
+|------|----------|
+| فرانت‌اند | [Next.js](https://nextjs.org) (App Router) |
+| بک‌اند / CMS | [WordPress](https://wordpress.org) به‌صورت Headless |
+| روش اتصال | **WordPress REST API** |
+| زبان | JavaScript / TypeScript |
+| استایل | Tailwind CSS |
+| دیپلوی | [Vercel](https://vercel.com) |
+
+---
+
+## 📋 پیش‌نیازها
+
+- Node.js نسخه‌ی `18.17` یا بالاتر
+- npm یا yarn یا pnpm یا bun
+- یک نصب وردپرس (محلی یا آنلاین) که **REST API** آن فعال باشد
+- (اختیاری) SSL روی دامنه‌ی وردپرس برای امنیت بیشتر
+
+---
+
+## ⚙️ نصب و راه‌اندازی
+
+### ۱. کلون کردن پروژه
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone https://github.com/aliap102030/headless-wordpress-next-js.git
+cd headless-wordpress-next-js
