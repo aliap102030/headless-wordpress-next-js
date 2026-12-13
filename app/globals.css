@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-vazir), ui-sans-serif, system-ui, sans-serif;
+
+  --color-cream: #fbfaf6;
+  --color-sand: #eaf2ec;
+  --color-ink: #1f2a23;
+  --color-ink-soft: #5d6b61;
+  --color-brand: #26a14f;
+  --color-brand-dark: #1b7a3b;
+  --color-brand-light: #dff3e6;
+  --color-leaf: #1b7a3b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #cdebd7;
+}
+
+/* layout helper */
+.shell {
+  width: 100%;
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+/* hide scrollbar for horizontal lists */
+.no-bar {
+  scrollbar-width: none;
+}
+.no-bar::-webkit-scrollbar {
+  display: none;
+}
+
+/* product price box keeps the WooCommerce currency symbol */
+.woo-price {
+  font-variant-numeric: tabular-nums;
+}
